@@ -21,3 +21,4 @@ TODO:
     Modify Titlepage, remove name and add something useful
     Add a slide for reaction forces analysis
     Add a slide for sensitivity analysis
+    Add nomenclature
